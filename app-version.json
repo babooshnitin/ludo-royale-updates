@@ -3,7 +3,7 @@
   "latestVersionCode": 7,
   "minVersionCode": 1,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/babooshnitin/ludo-royale-updates/releases/latest/download/LudoRoyale-release.apk",
+  "apkUrl": "https://raw.githubusercontent.com/babooshnitin/ludo-royale-updates/main/LudoRoyale-release.apk",
   "fallbackUrl": "https://playludo.ai.studio",
   "title": "Ludo Royale v3.2.0 — Royal Deluxe Edition",
   "releaseNotes": [
@@ -11,6 +11,6 @@
     "5 Unlockable 3D Dice Skins + 4 Crown/Diamond/Shield Pawn Styles (100% Free Coins)",
     "Bonus 120 FPS Snakes & Ladders Mode + 2v2 Team-Up Ludo",
     "Animated Desi Reaction Stickers, Musical Rising-Pitch Hops & Royal Lobby Music",
-    "1-Tap WhatsApp Invite Deep Links — auto-join rooms directly from links!"
+    "1-Tap WhatsApp Invite Deep Links & Instant Public In-App Updates"
   ]
 }
