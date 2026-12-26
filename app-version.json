@@ -1,17 +1,16 @@
 {
-  "latestVersionName": "3.3.0",
-  "latestVersionCode": 8,
+  "latestVersionName": "3.3.1",
+  "latestVersionCode": 9,
   "minVersionCode": 1,
   "forceUpdate": false,
   "apkUrl": "https://raw.githubusercontent.com/babooshnitin/ludo-royale-updates/main/LudoRoyale-release.apk",
   "fallbackUrl": "https://playludo.ai.studio",
-  "title": "Ludo Royale v3.3.0 — Viral Champion Edition",
+  "title": "Ludo Royale v3.3.1 — Direct App Invite Links",
   "releaseNotes": [
-    "8-Player Royal Cup Knockout Tournaments (Bronze, Mumbai Gold & India Grand Master)",
-    "1-Tap Shareable Victory Poster Images for WhatsApp & Instagram Status",
-    "Instant English, हिन्दी (Hindi) & Hinglish 1-Tap Language Switcher",
-    "3 New India Festival & Sports Themes: Cricket IPL, Diwali Gold & Holi Splash (9 Total)",
-    "2-Min Turbo Rush Mode, India City Club Tags, 8 Career Trophies & Expressive Audio Taunts",
-    "Live Fair-Play RNG Roll Strip & 2v2 Tactical Ally Pings (100% Free Virtual Coins)"
+    "Verified Android 12+ App Links: invite links now open straight in the Ludo Royale app!",
+    "Supports room, spectator watch & friend invite links via HTTPS and ludoroyale://",
+    "8-Player Royal Cup Knockout Tournaments + 1-Tap Shareable Victory Poster Images",
+    "Instant English, हिन्दी & Hinglish + Cricket IPL, Diwali Gold & Holi Splash Themes",
+    "2-Min Turbo Rush, City Club Tags, 8 Career Trophies & Live Fair-Play RNG Strip"
   ]
 }
