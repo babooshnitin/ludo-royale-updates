@@ -1,16 +1,17 @@
 {
-  "latestVersionName": "3.2.0",
-  "latestVersionCode": 7,
+  "latestVersionName": "3.3.0",
+  "latestVersionCode": 8,
   "minVersionCode": 1,
   "forceUpdate": false,
   "apkUrl": "https://raw.githubusercontent.com/babooshnitin/ludo-royale-updates/main/LudoRoyale-release.apk",
   "fallbackUrl": "https://playludo.ai.studio",
-  "title": "Ludo Royale v3.2.0 — Royal Deluxe Edition",
+  "title": "Ludo Royale v3.3.0 — Viral Champion Edition",
   "releaseNotes": [
-    "Lucky Daily Spin Wheel, 7-Day Login Streak, Virtual Coins & Daily Quests",
-    "5 Unlockable 3D Dice Skins + 4 Crown/Diamond/Shield Pawn Styles (100% Free Coins)",
-    "Bonus 120 FPS Snakes & Ladders Mode + 2v2 Team-Up Ludo",
-    "Animated Desi Reaction Stickers, Musical Rising-Pitch Hops & Royal Lobby Music",
-    "1-Tap WhatsApp Invite Deep Links & Instant Public In-App Updates"
+    "8-Player Royal Cup Knockout Tournaments (Bronze, Mumbai Gold & India Grand Master)",
+    "1-Tap Shareable Victory Poster Images for WhatsApp & Instagram Status",
+    "Instant English, हिन्दी (Hindi) & Hinglish 1-Tap Language Switcher",
+    "3 New India Festival & Sports Themes: Cricket IPL, Diwali Gold & Holi Splash (9 Total)",
+    "2-Min Turbo Rush Mode, India City Club Tags, 8 Career Trophies & Expressive Audio Taunts",
+    "Live Fair-Play RNG Roll Strip & 2v2 Tactical Ally Pings (100% Free Virtual Coins)"
   ]
 }
